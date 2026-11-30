@@ -169,3 +169,156 @@ body {
 .error-text {
   color: #fca5a5;
 }
+
+.app-nav {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-links,
+.user-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-link {
+  color: #c7d2fe;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  border-color: #6366f1;
+  color: #ffffff;
+}
+
+.welcome-badge {
+  background-color: #312e81;
+  color: #c7d2fe;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.secondary-btn,
+.danger-btn {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.secondary-btn {
+  background-color: #334155;
+  color: #f8fafc;
+  border: 1px solid #475569;
+}
+
+.secondary-btn:hover {
+  background-color: #475569;
+}
+
+.danger-btn {
+  background-color: #7f1d1d;
+  color: #fef2f2;
+  border: 1px solid #991b1b;
+}
+
+.danger-btn:hover {
+  background-color: #991b1b;
+}
+
+.auth-card {
+  max-width: 460px;
+  margin: 0 auto;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.auth-card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.auth-subtitle {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.form-group input {
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: 2px solid #334155;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #6366f1;
+}
+
+.password-hint {
+  color: #94a3b8;
+  font-size: 0.82rem;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.auth-switch {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.auth-switch a {
+  color: #818cf8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
